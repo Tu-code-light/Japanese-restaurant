@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Báo cáo đồ án môn học - Trang quản lý bán hàng và gọi món qua QR</title>
+<style>
+@page { size: A4; margin: 2.5cm 2cm 2.5cm 3cm; }
+body { font-family: "Times New Roman", serif; font-size: 13pt; line-height: 1.5; color: #000; }
+h1,h2,h3 { font-family: "Times New Roman", serif; }
+h1 { font-size: 16pt; text-align:center; }
+h2 { font-size: 15pt; }
+h3 { font-size: 13pt; }
+p { text-align: justify; text-indent: 1cm; }
+.cover { text-align:center; page-break-after:always; }
+.cover p { text-align:center; text-indent:0; }
+.center { text-align:center; text-indent:0; }
+table { border-collapse: collapse; width:100%; margin: 10px 0; font-size: 12pt; }
+th,td { border:1px solid #000; padding:6px; }
+th { text-align:center; }
+.caption { text-align:center; font-style:italic; text-indent:0; }
+.placeholder { border:1px dashed #888; padding:14px; text-align:center; color:#555; }
+</style>
+</head>
+<body>
+<div class="cover">
+<p style="font-weight:bold;font-size:16pt;margin-top:30px">TRƯỜNG ĐẠI HỌC GIAO THÔNG VẬN TẢI TP. HỒ CHÍ MINH</p>
+<p style="margin-top:42px;font-size:24pt;font-weight:bold;color:#11877f">UTH</p>
+<p style="font-weight:bold;font-size:14pt;margin-top:55px">BÁO CÁO ĐỒ ÁN MÔN HỌC</p>
+<p style="font-weight:bold;font-size:18pt">LẬP TRÌNH MẠNG</p>
+<p style="font-weight:bold;font-size:17pt;margin-top:22px">ĐỀ TÀI DỰ ÁN:</p>
+<p style="font-weight:bold;font-size:19pt">TRANG QUẢN LÝ BÁN HÀNG VÀ GỌI MÓN QUA QR</p>
+<p style="text-align:left;margin:35px 0 0 12%;text-indent:0;font-size:14pt"><b>GIẢNG VIÊN:</b> Đặng Nhân Cách</p>
+<p style="text-align:left;margin:12px 0 8px 12%;text-indent:0;font-size:14pt"><b>DANH SÁCH THÀNH VIÊN:</b></p>
+<table style="width:82%;margin:auto">
+<tr><th>STT</th><th>Họ và tên</th><th>MSSV</th><th>Đóng góp</th></tr>
+<tr><td style="text-align:center">1</td><td>Đặng Thanh Tú</td><td style="text-align:center">075206004250</td><td style="text-align:center">30%</td></tr>
+<tr><td style="text-align:center">2</td><td>Phan Thanh Tùng</td><td style="text-align:center">052206007496</td><td style="text-align:center">21%</td></tr>
+<tr><td style="text-align:center">3</td><td>Nguyễn Đăng Khoa 1</td><td style="text-align:center">072206009849</td><td style="text-align:center">17%</td></tr>
+<tr><td style="text-align:center">4</td><td>Nguyễn Đăng Khoa 2</td><td style="text-align:center">075206000244</td><td style="text-align:center">17%</td></tr>
+<tr><td style="text-align:center">5</td><td>Đoàn Trung Ngọc</td><td style="text-align:center">045206005376</td><td style="text-align:center">15%</td></tr>
+<tr><th colspan="3">Tổng</th><th>100%</th></tr>
+</table>
+<p style="margin-top:42px;text-align:right;font-style:italic">TP. Hồ Chí Minh, ngày 04 tháng 12 năm 2026</p>
+</div>
+<h1>MỤC LỤC</h1>
+<p>Chương 1. Giới thiệu đề tài</p><p>Chương 2. Cơ sở lý thuyết và công nghệ</p><p>Chương 3. Phân tích, thiết kế và triển khai hệ thống</p><p>Chương 4. Kết quả chạy thực tế, kiểm thử và đánh giá</p><p>Chương 5. Kết luận và hướng phát triển</p><p>Tài liệu tham khảo</p><p>Phụ lục</p>
+<h1>CHƯƠNG 1. GIỚI THIỆU ĐỀ TÀI</h1>
+<h2>1.1 Bối cảnh</h2>
+<p>Đề tài xây dựng trang quản lý bán hàng và gọi món qua mã QR cho nhà hàng. Khách hàng quét mã QR gắn với bàn để mở thực đơn trên điện thoại, chọn món và gửi đơn. Nhân viên tiếp nhận đơn, theo dõi tiến độ và cập nhật trạng thái; quản lý sử dụng trang quản trị để theo dõi đơn hàng, thực đơn, bàn và số liệu bán hàng. Phạm vi mô tả trong báo cáo căn cứ vào mã nguồn và tài liệu dự án hiện có.</p>
+<h2>1.2 Mục tiêu</h2>
+<p>Mục tiêu là xây dựng ứng dụng web kết nối giao diện khách hàng và giao diện nhân viên/quản lý với backend và cơ sở dữ liệu. Hệ thống hỗ trợ gửi đơn, quản lý trạng thái đơn, quản lý bàn và thực đơn, đồng thời truyền cập nhật trạng thái theo thời gian thực. Các kết quả định lượng về hiệu năng chỉ được nêu khi có log kiểm thử tương ứng.</p>
+<h2>1.3 Phạm vi và đối tượng sử dụng</h2>
+<p>Đối tượng sử dụng gồm khách hàng, nhân viên và người quản lý. Các chức năng thể hiện trong repository gồm xem thực đơn, gửi đơn, xử lý đơn, quản lý bàn và QR, quản lý danh mục/món, cùng trang thống kê. Thanh toán trực tuyến và triển khai nhiều máy chủ là hướng mở rộng, không được xem là chức năng đã hoàn thành nếu chưa có minh chứng.</p>
+<h1>CHƯƠNG 2. CƠ SỞ LÝ THUYẾT VÀ CÔNG NGHỆ</h1>
+<h2>2.1 Mã QR trong quy trình gọi món</h2>
+<p>Mã QR được dùng làm phương tiện mở đường dẫn gọi món gắn với bàn. Trong hệ thống, mỗi bàn có token QR riêng; máy chủ cần xác thực token và ánh xạ đúng bàn trước khi xử lý đơn. QR chỉ hỗ trợ truy cập luồng gọi món, không thay thế cơ chế xác thực tài khoản quản trị hoặc quy trình thanh toán.</p>
+<h2>2.2 Kiến trúc ứng dụng web</h2>
+<p>Hệ thống phân thành giao diện frontend, backend/API và cơ sở dữ liệu. Frontend hiển thị dữ liệu và tiếp nhận thao tác; backend áp dụng quy tắc nghiệp vụ, kiểm tra dữ liệu và quyền truy cập; cơ sở dữ liệu lưu thông tin có cấu trúc. Cách phân tách này giúp tránh để trình duyệt truy cập trực tiếp vào cơ sở dữ liệu.</p>
+<h2>2.3 Công nghệ sử dụng</h2>
+<table><tr><th>Thành phần</th><th>Công nghệ theo repository</th><th>Vai trò</th></tr>
+<tr><td>Frontend</td><td>React 18, Vite, React Router</td><td>Giao diện và điều hướng</td></tr>
+<tr><td>Quản lý trạng thái</td><td>Zustand</td><td>Lưu trạng thái giao diện</td></tr>
+<tr><td>Backend</td><td>Node.js, Express</td><td>API và xử lý nghiệp vụ</td></tr>
+<tr><td>Thời gian thực</td><td>Socket.IO</td><td>Phát cập nhật đơn hàng</td></tr>
+<tr><td>Cơ sở dữ liệu</td><td>PostgreSQL</td><td>Lưu tài khoản, bàn, món và đơn</td></tr>
+<tr><td>Kiểm tra dữ liệu/xác thực</td><td>Zod, JWT</td><td>Kiểm tra đầu vào và xác thực</td></tr></table>
+<h2>2.4 Giao tiếp thời gian thực</h2>
+<p>HTTP API được dùng để gửi yêu cầu và nhận phản hồi; Socket.IO được dùng để thông báo các thay đổi mà giao diện cần hiển thị gần như tức thời. Máy chủ vẫn phải lưu trạng thái đơn trong cơ sở dữ liệu; sự kiện realtime là cơ chế đồng bộ giao diện, không phải nơi lưu trữ dữ liệu chính.</p>
+<h1>CHƯƠNG 3. PHÂN TÍCH, THIẾT KẾ VÀ TRIỂN KHAI</h1>
+<h2>3.1 Quy trình nghiệp vụ</h2>
+<p>Khách quét QR của bàn, xem thực đơn, chọn món và gửi đơn. Backend tiếp nhận, kiểm tra món/giá và ghi đơn cùng các dòng chi tiết. Nhân viên xem đơn trên trang quản trị và cập nhật trạng thái; hệ thống phát thông báo để giao diện liên quan cập nhật. Luồng trạng thái được mô tả là chờ xác nhận, đã nhận, đang làm, đã phục vụ và thanh toán.</p>
+<h2>3.2 Thiết kế dữ liệu</h2>
+<p>Cơ sở dữ liệu có các thực thể chính gồm cửa hàng, người dùng, bàn, danh mục, món ăn, đơn hàng và chi tiết đơn hàng. Các khóa ngoại biểu diễn quan hệ; các ràng buộc kiểm tra giới hạn giá, số lượng, vai trò và trạng thái. Chi tiết đơn lưu tên và giá tại thời điểm đặt để đơn cũ không bị thay đổi khi thực đơn được cập nhật.</p>
+<h2>3.3 Các chức năng chính</h2>
+<ul><li>Khách xem thực đơn và đặt món từ QR bàn.</li><li>Nhân viên theo dõi đơn và cập nhật trạng thái.</li><li>Quản lý bàn, mã QR, danh mục và món.</li><li>Xem thống kê doanh thu, đơn hàng gần đây và món bán chạy.</li></ul>
+<h2>3.4 Biện pháp xử lý tình huống</h2>
+<p>Tài liệu dự án mô tả khóa idempotency để hạn chế đơn trùng, kiểm tra trạng thái cập nhật để tránh ghi đè không hợp lệ, lưu giá món theo thời điểm đặt và phân nhóm Socket.IO theo cửa hàng/bàn. Đây là các giải pháp được mô tả trong mã/tài liệu; hiệu quả cần đánh giá bằng kiểm thử có log.</p>
+<h1>CHƯƠNG 4. KẾT QUẢ CHẠY THỰC TẾ, KIỂM THỬ VÀ ĐÁNH GIÁ</h1>
+<h2>4.1 Giao diện đăng nhập</h2>
+<div class="placeholder">[CHÈN ẢNH CHẠY THỰC TẾ: giao diện đăng nhập — ảnh đã gửi trong cuộc trò chuyện]</div>
+<p class="caption">Hình 1. Giao diện đăng nhập quản trị bằng tiếng Việt.</p>
+<h2>4.2 Trang thống kê và doanh thu</h2>
+<div class="placeholder">[CHÈN ẢNH CHẠY THỰC TẾ: trang thống kê tổng quan và biểu đồ doanh thu — ảnh đã gửi]</div>
+<p class="caption">Hình 2. Trang thống kê tổng quan gồm biểu đồ doanh thu và các chỉ số đơn hàng.</p>
+<div class="placeholder">[CHÈN ẢNH CHẠY THỰC TẾ: biểu đồ theo ngày — ảnh đã gửi]</div>
+<p class="caption">Hình 3. Biểu đồ doanh thu theo ngày; ảnh hiển thị 8.525.000đ và 14 đơn tại mốc 11-19.</p>
+<h2>4.3 Danh sách đơn hàng</h2>
+<div class="placeholder">[CHÈN ẢNH CHẠY THỰC TẾ: danh sách đơn gần đây và hộp thoại tất cả đơn hàng — ảnh đã gửi]</div>
+<p class="caption">Hình 4. Danh sách đơn hàng gần đây với mã đơn, bàn, thời gian, tổng tiền và trạng thái.</p>
+<p>Ảnh chụp hiển thị các đơn #21–#30 ở trạng thái “Đã thanh toán”, cùng các thao tác và phân trang. Đây là dữ liệu hiển thị trên giao diện tại thời điểm chụp, không phải số liệu tổng hợp cho mọi thời điểm.</p>
+<h2>4.4 Món ăn bán chạy</h2>
+<div class="placeholder">[CHÈN ẢNH CHẠY THỰC TẾ: bảng top món ăn bán chạy — ảnh đã gửi]</div>
+<p class="caption">Hình 5. Bảng xếp hạng món ăn theo số lượng và doanh thu.</p>
+<p>Bảng trong ảnh hiển thị các món như Karaage (15 phần, 1.035.000đ), California Roll (12 phần, 948.000đ), Sushi cá hồi (11 phần, 649.000đ) và Unadon (8 phần, 1.512.000đ). Đây là dữ liệu thể hiện trên ảnh giao diện được cung cấp.</p>
+<h2>4.5 Kiểm thử</h2>
+<p>Repository có hướng dẫn chạy kiểm thử backend, realtime, tích hợp và tải. Báo cáo này chưa được cung cấp log thực thi nên không tự kết luận các kiểm thử đã thành công. Nhóm cần bổ sung kết quả thực tế vào bảng sau trước khi nộp:</p>
+<table><tr><th>Ca kiểm thử</th><th>Kết quả mong đợi</th><th>Kết quả thực tế</th><th>Trạng thái/bằng chứng</th></tr>
+<tr><td>Quét QR hợp lệ</td><td>Mở đúng bàn</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td></tr>
+<tr><td>Gửi đơn</td><td>Đơn được lưu và hiện ở trang nhân viên</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td></tr>
+<tr><td>Gửi lại cùng yêu cầu</td><td>Không tạo đơn trùng</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td></tr>
+<tr><td>Cập nhật trạng thái</td><td>Trạng thái lưu và đồng bộ</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td></tr>
+<tr><td>Mất mạng/kết nối lại</td><td>Dữ liệu được đồng bộ lại</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td></tr></table>
+<h2>4.6 Đánh giá</h2>
+<p>Ảnh giao diện cung cấp minh họa cho trang đăng nhập và một số thành phần của trang thống kê. Mã nguồn còn thể hiện các chức năng bàn/QR, thực đơn, đơn hàng và báo cáo. Chưa có rubric, log kiểm thử hay số liệu tải thực tế, do đó chưa thể chấm điểm theo tiêu chí môn học hoặc đưa ra kết luận định lượng về hiệu năng.</p>
+<h1>CHƯƠNG 5. KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN</h1>
+<h2>5.1 Kết luận</h2>
+<p>Đề tài xây dựng trang quản lý bán hàng và gọi món qua QR, kết hợp giao diện web, backend, PostgreSQL và giao tiếp thời gian thực. Tài liệu dự án và ảnh giao diện cho thấy các phần quản lý đơn, thống kê doanh thu và món bán chạy. Báo cáo đã trình bày phạm vi theo bằng chứng hiện có; các kết luận về kiểm thử và hiệu năng cần chờ nhóm cung cấp log và môi trường chạy.</p>
+<h2>5.2 Hướng phát triển</h2>
+<p>Các hướng mở rộng có thể xem xét gồm tích hợp thanh toán trực tuyến, hỗ trợ in hóa đơn, bổ sung báo cáo theo ca và triển khai nhiều máy chủ với bộ chia sẻ sự kiện/cache. Đây là đề xuất phát triển, không khẳng định đã hoàn thành trong phiên bản hiện tại.</p>
+<h1>PHÂN CÔNG CÔNG VIỆC NHÓM</h1>
+<table><tr><th>STT</th><th>Họ và tên</th><th>Nội dung phụ trách</th><th>Công việc cụ thể/kết quả bàn giao</th><th>Tỷ lệ</th></tr>
+<tr><td>1</td><td>Đặng Thanh Tú</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td><td>30%</td></tr>
+<tr><td>2</td><td>Phan Thanh Tùng</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td><td>21%</td></tr>
+<tr><td>3</td><td>Nguyễn Đăng Khoa 1 (072206009849)</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td><td>17%</td></tr>
+<tr><td>4</td><td>Nguyễn Đăng Khoa 2 (075206000244)</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td><td>17%</td></tr>
+<tr><td>5</td><td>Đoàn Trung Ngọc</td><td>[NHÓM CẦN BỔ SUNG]</td><td>[NHÓM CẦN BỔ SUNG]</td><td>15%</td></tr>
+<tr><th colspan="4">Tổng</th><th>100%</th></tr></table>
+<h1>TÀI LIỆU THAM KHẢO</h1>
+<p>[1] Nhóm dự án. (n.d.). <i>Quản lý bán hàng và gọi món tại bàn qua QR Code (Japanese Restaurant)</i>. GitHub. https://github.com/Tu-code-light/Japanese-restaurant/blob/devdevelop/README.md</p>
+<p>[2] Nhóm dự án. (n.d.). <i>System Architecture</i>. GitHub. https://github.com/Tu-code-light/Japanese-restaurant/blob/devdevelop/qr-order/docs/SYSTEM_ARCHITECTURE.md</p>
+<p>[3] Nhóm dự án. (n.d.). <i>Testing Guide</i>. GitHub. https://github.com/Tu-code-light/Japanese-restaurant/blob/devdevelop/qr-order/docs/TESTING_GUIDE.md</p>
+<p>[4] Nhóm dự án. (n.d.). <i>User Manual</i>. GitHub. https://github.com/Tu-code-light/Japanese-restaurant/blob/devdevelop/qr-order/docs/USER_MANUAL.md</p>
+<p>[5] Nhóm dự án. (n.d.). <i>Database schema</i>. GitHub. https://github.com/Tu-code-light/Japanese-restaurant/blob/devdevelop/qr-order/backend/db/schema.sql</p>
+<h1>PHỤ LỤC: NỘI DUNG NHÓM CẦN HOÀN THIỆN</h1>
+<ul><li>Bổ sung mã học phần, lớp, khoa/bộ môn nếu mẫu yêu cầu.</li><li>Thay các khung [CHÈN ẢNH...] bằng ảnh gốc trong Word; ảnh gửi trong hội thoại không tự được đính kèm vào tệp repository.</li><li>Điền kết quả chạy kiểm thử có log/bằng chứng.</li><li>Điền nội dung phụ trách và kết quả bàn giao thực tế của từng thành viên.</li><li>Đối chiếu báo cáo với rubric chính thức nếu giảng viên cung cấp.</li></ul>
+</body>
+</html>
